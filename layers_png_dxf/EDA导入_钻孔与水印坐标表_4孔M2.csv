@@ -1,0 +1,6 @@
+﻿Name,Type,X_mm_BotLeftOrigin,Y_mm_BotLeftOrigin,Drill_mm,Pad_Outer_mm,Shape,Notes
+H1_TopLeft,M2_PTH,2.520,53.480,2.20,3.20,Round,多层通孔焊盘(精准对齐正反四角金环正心_保留外圈小金点)
+H2_TopRight,M2_PTH,96.980,53.480,2.20,3.20,Round,多层通孔焊盘(精准对齐正反四角金环正心_保留外圈小金点)
+H3_BotLeft,M2_PTH,2.520,2.520,2.20,3.20,Round,多层通孔焊盘(精准对齐正反四角金环正心_保留外圈小金点)
+H4_BotRight,M2_PTH,96.980,2.520,2.20,3.20,Round,多层通孔焊盘(精准对齐正反四角金环正心_保留外圈小金点)
+JLC_Code,TopSilkText,53.000,52.500,0.00,0.00,Text,顶层丝印层放置文本 JLCJLCJLCJLC (字高1.0mm_线宽0.15mm_顶部居中偏右纯净深蓝空区_下单选指定位置)
